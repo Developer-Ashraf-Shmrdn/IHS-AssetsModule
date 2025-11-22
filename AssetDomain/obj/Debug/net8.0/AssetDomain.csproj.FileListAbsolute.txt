@@ -1,0 +1,12 @@
+D:\repos\IHS(Integration Human Systems)\AssetDomain\bin\Debug\net8.0\AssetDomain.deps.json
+D:\repos\IHS(Integration Human Systems)\AssetDomain\bin\Debug\net8.0\AssetDomain.dll
+D:\repos\IHS(Integration Human Systems)\AssetDomain\bin\Debug\net8.0\AssetDomain.pdb
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\AssetDomain.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\AssetDomain.AssemblyInfoInputs.cache
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\AssetDomain.AssemblyInfo.cs
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\AssetDomain.csproj.CoreCompileInputs.cache
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\AssetDomain.sourcelink.json
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\AssetDomain.dll
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\refint\AssetDomain.dll
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\AssetDomain.pdb
+D:\repos\IHS(Integration Human Systems)\AssetDomain\obj\Debug\net8.0\ref\AssetDomain.dll
